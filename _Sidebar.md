@@ -1,0 +1,16 @@
+# My menu
+* [Home][home]
+* [Overwiev][overwiev]
+* [Installation][installation]
+* [Minimal configuration][configuration]
+* [glonassd.conf][glonassdconf]
+* [forward.conf][forwardconf]
+* [tgpsdata.sql][tgpsdatasql]
+
+[home]: https://github.com/fandrej/glonassd/wiki
+[overwiev]: https://github.com/fandrej/glonassd/wiki/Overwiev
+[installation]: https://github.com/fandrej/glonassd/wiki/Installation
+[configuration]: https://github.com/fandrej/glonassd/wiki/Minimal-configuration
+[glonassdconf]: https://github.com/fandrej/glonassd/wiki/glonassd.conf
+[forwardconf]: https://github.com/fandrej/glonassd/wiki/forward.conf
+[tgpsdatasql]: https://github.com/fandrej/glonassd/wiki/tgpsdata.sql

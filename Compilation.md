@@ -1,4 +1,5 @@
 ### Compilation
+**glonassd** written in C.
 Use Makefile for compilation.
 
 **make all** for compile daemon + database library + terminals libraries<br>

@@ -1,7 +1,7 @@
 ### glonassd.conf overwiev
 
 Main configuration file is plain text file "glonassd.conf".<br>
-If this file not in daemon directory, run daemon with parameter -c \</full/path/to/config.file\>.<br>
+If this file not in daemon directory, run daemon with parameter -c /full/path/to/config.file.<br>
 Each parameter placed in new line. Parameters grouped in sections. Strings with comments started with char ';' or '#'. Empty lines ignored.<br>
 Example:
 

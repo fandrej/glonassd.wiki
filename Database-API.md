@@ -27,7 +27,7 @@ ST_CONFIG_SERVER contains database parameters, such as host, port, name, user, p
 
 ### Message queue
 Queue created with function [mq_open](http://man7.org/linux/man-pages/man3/mq_open.3.html) and has name defined in constant QUEUE_WORKER (in glonassd.h).<br>
-Each terminal processing library also open this queue and write decoded terminal data (messages) into it.<br>
+Each terminal processing thread also open this queue and write decoded terminal data (messages) into it.<br>
 Messages for this queue described in file **de.h** (ST_RECORD stucture).
 
 Each POSIX message queue in linux has fixed size, known as "POSIX message queues" and you can see it by use command "ulimit -a". For 64-bit system this size, by default, is 819200 bytes.<br>

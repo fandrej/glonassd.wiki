@@ -22,7 +22,7 @@ This function running in a separate thread and doing all the work:
 
 Function called from main module like this:<br>
 _pthread_create(&db_thread, NULL, db_thread_func, &stConfigServer);_<br>
-where **stConfigServer** is pointer to main configuration structure ST_CONFIG_SERVER (glonassd.h).<br>
+where _stConfigServer_ is pointer to main configuration structure ST_CONFIG_SERVER (glonassd.h).<br>
 ST_CONFIG_SERVER contains database parameters, such as host, port, name, user, password, etc.
 
 ### Message queue

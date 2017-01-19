@@ -1,5 +1,4 @@
-# glonassd wiki
-
+### About
 **glonassd** is a linux daemon that receives data from a GPS / GLONASS trackers, processing and preserving them in a database.<br>
 
 ### Author

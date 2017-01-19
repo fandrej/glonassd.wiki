@@ -6,6 +6,13 @@ To use another database your must write library with two functions:
 * void *db_thread(void *arg)
 * void *timer_function(void *ptr)
 
+### Sorce file headers
+The source file must contains three headers:
+
+	#include "glonassd.h"
+	#include "de.h"
+	#include "logger.h"
+
 ### db_thread function
 This function running in a separate thread and doing all the work:
 * open and close database connection
@@ -45,5 +52,10 @@ where _sql_insert_point_ is text of the SQL-operator for insert record in the da
 ### timer_function function
 The timer_function is timer triggered function. It also work in separate thread and usually call script, specified in configuration file glonassd.conf in section **server** to parameter **timer**.<br>
 The argument _ptr_ is pointer to timer structure ST_TIMER (glonassd.h). This structure contains path to the fired script. Before calling script, function can connect to database if needded.
+
+### Log errors
+To log errors you can call log-function like this:
+
+	logging("database thread[%ld]: error %d: %s\n", syscall(SYS_gettid), errno, strerror(errno));
 
 To be continued.

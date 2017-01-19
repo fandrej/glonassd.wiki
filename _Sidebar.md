@@ -8,6 +8,7 @@
 * [tgpsdata.sql][tgpsdatasql]
 * [Compilation][compilation]
 * [Binary][binary]
+* [Database API][databaseapi]
 
 [home]: https://github.com/fandrej/glonassd/wiki
 [overwiev]: https://github.com/fandrej/glonassd/wiki/Overwiev
@@ -18,3 +19,4 @@
 [tgpsdatasql]: https://github.com/fandrej/glonassd/wiki/tgpsdata.sql
 [compilation]: https://github.com/fandrej/glonassd/wiki/Compilation
 [binary]: https://github.com/fandrej/glonassd/wiki/Binary
+[databaseapi]: https://github.com/fandrej/glonassd/wiki/Database-API

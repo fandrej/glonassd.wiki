@@ -1,4 +1,4 @@
-In **glonassd.conf** file in **server** section edit values for:<br>
+In [glonassd.conf](/fandrej/glonassd/wiki/glonassd.conf) file in **server** section edit values for:<br>
 **listen** - IP addres listen trackers interface<br>
 **transmit** - IP addres retranslation to remote server interface<br>
 **log_file** - full path to log file<br>

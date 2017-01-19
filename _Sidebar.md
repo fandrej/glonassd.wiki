@@ -6,6 +6,8 @@
 * [glonassd.conf][glonassdconf]
 * [forward.conf][forwardconf]
 * [tgpsdata.sql][tgpsdatasql]
+* [Compilation][compilation]
+* [Binary][binary]
 
 [home]: https://github.com/fandrej/glonassd/wiki
 [overwiev]: https://github.com/fandrej/glonassd/wiki/Overwiev
@@ -14,3 +16,5 @@
 [glonassdconf]: https://github.com/fandrej/glonassd/wiki/glonassd.conf
 [forwardconf]: https://github.com/fandrej/glonassd/wiki/forward.conf
 [tgpsdatasql]: https://github.com/fandrej/glonassd/wiki/tgpsdata.sql
+[compilation]: https://github.com/fandrej/glonassd/wiki/Compilation
+[binary]: https://github.com/fandrej/glonassd/wiki/Binary

@@ -58,4 +58,16 @@ To log errors you can call log-function like this:
 
 	logging("database thread[%ld]: error %d: %s\n", syscall(SYS_gettid), errno, strerror(errno));
 
+### Compile plugin library
+Compile can be like this:
+
+	gcc -c -std=gnu99 -D_REENTERANT -m64 -fpic -Wall -Werror -O2 -flto -g0 -I/usr/include/nptl -lpq -lpthread -L/usr/lib/nptl -rdynamic -ldl -lrt -lm db.c -o db.o
+	gcc -shared -o db.so db.o
+
+where db.c is source file and db.so is plugin library.
+
+### Use plugin library with daemon
+To connect plugin library to daemon set parameter **db_type** in glonassd.conf file to name of the .so file. E.g. db_type=pg for pg.so.
+
+
 To be continued.

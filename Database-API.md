@@ -1,6 +1,6 @@
 ### Plugin library for database
 
-Current build worked with PostgreSQL database.<br> 
+Current build working with PostgreSQL database.<br> 
 Database module has name **pg.so**, it is dinamyc load plugin.<br>
 To use another database your must write library with two functions: 
 * void *db_thread(void *arg)

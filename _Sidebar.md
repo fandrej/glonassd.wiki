@@ -1,4 +1,4 @@
-# My menu
+# Wiki content
 * [Home][home]
 * [Overwiev][overwiev]
 * [Installation][installation]

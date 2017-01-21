@@ -21,7 +21,9 @@ This function running in a separate thread and doing all the work:
 * write data to database
 
 Main module call this function like this:<br>
-_pthread_create(&db_thread, NULL, db_thread_func, &stConfigServer);_<br>
+
+    pthread_create(&db_thread, NULL, db_thread_func, &stConfigServer);
+
 where _stConfigServer_ is pointer to main configuration structure ST_CONFIG_SERVER (glonassd.h).<br>
 ST_CONFIG_SERVER contains database parameters, such as host, port, name, user, password, etc.
 

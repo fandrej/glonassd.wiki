@@ -11,7 +11,7 @@ Databases can be added using plug libraries.
 * Data transfer on the fly to another server with transcoding to a different protocol (to Wialon NIS or EGTS only) or without transcoding.
 * Automatic restoration of connections to the remote server when the connection is broken.
 * Storing data at the time of connection failure with the remote server and sending the stored data after the restoration of communication.
-* The maximum number of relay servers: 3 for each terminal.
-* Perform scheduled tasks (maximum 5 timers).
+* The maximum number of relay servers: three for each terminal.
+* Perform scheduled tasks (maximum five timers).
 * Easy configuration using two *.conf files.
 * Extensibility through plug libraries without recompilation daemon.

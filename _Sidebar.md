@@ -10,6 +10,7 @@
 * [Binary][binary]
 * [Database API][databaseapi]
 * [Terminal API][terminalapi]
+* [Forwarding][forwarding]
 
 [home]: https://github.com/fandrej/glonassd/wiki
 [overwiev]: https://github.com/fandrej/glonassd/wiki/Overwiev
@@ -22,3 +23,4 @@
 [binary]: https://github.com/fandrej/glonassd/wiki/Binary
 [databaseapi]: https://github.com/fandrej/glonassd/wiki/Database-API
 [terminalapi]: https://github.com/fandrej/glonassd/wiki/Terminal-API
+[forwarding]: https://github.com/fandrej/glonassd/wiki/Forwarding

@@ -13,5 +13,5 @@ Databases can be added using plug libraries.
 * Storing data at the time of connection failure with the remote server and sending the stored data after the restoration of communication.
 * The maximum number of relay servers: 3 for each terminal.
 * Perform scheduled tasks (maximum 5 timers).
-* Easy configuration using .conf files
+* Easy configuration using two *.conf files.
 * Extensibility through plug libraries without recompilation daemon.

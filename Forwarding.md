@@ -16,8 +16,8 @@ In this example:
 * _wialon_egts_ is a name of the server;
 * _193.193.165.165_ is IP-address for server;
 * _20629_ is port of the server;
-* _0_ - tcp, 1 - udp (not available currently) protocol
-* _egts_ is terminal protocol
+* _0_ - tcp, 1 - udp (not available currently) protocol;
+* _egts_ is terminal protocol wich server wait at the this address/port/protocol.
 
 Then, create (or edit) _forward.conf_ file.
 Example:

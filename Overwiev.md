@@ -1,5 +1,5 @@
 ### Architecture
-The daemon has thread architecture: each terminal processed in separate thread. Database read/write routines and sheduled tasks work in separate thread also.
+The daemon has thread architecture: each terminal processed in separate thread. Database read/write routines and sheduled tasks work in separate threads also.
 
 ### Tracker protocols
 **Receiving:** Arnavi, Galileo (all versions), GPS101-GPS103, SAT-LITE / SAT-LITE2, Wialon IPS, Wialon NIS (SOAP / Olympstroy), EGTS (ERA-GLONASS).<br>

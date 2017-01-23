@@ -7,6 +7,7 @@
 * [forward.conf][forwardconf]
 * [tgpsdata.sql][tgpsdatasql]
 * [Compilation][compilation]
+* [Run][run]
 * [Binary][binary]
 * [Database API][databaseapi]
 * [Terminal API][terminalapi]
@@ -20,6 +21,7 @@
 [forwardconf]: https://github.com/fandrej/glonassd/wiki/forward.conf
 [tgpsdatasql]: https://github.com/fandrej/glonassd/wiki/tgpsdata.sql
 [compilation]: https://github.com/fandrej/glonassd/wiki/Compilation
+[run]: https://github.com/fandrej/glonassd/wiki/Run
 [binary]: https://github.com/fandrej/glonassd/wiki/Binary
 [databaseapi]: https://github.com/fandrej/glonassd/wiki/Database-API
 [terminalapi]: https://github.com/fandrej/glonassd/wiki/Terminal-API

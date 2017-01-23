@@ -27,11 +27,12 @@ Example:
     ;71108=server2
     ;71108=server3
 
-Up to three server for one terminal available.<br>
+Up to three servers for one terminal available.<br>
 The daemon will transcode terminal data from terminal protocol to server protocol if they do not match.
 
-Restart daemon after edit any of *.conf files.
+To disable forwarding commenting line with required server in _glonassd.conf_, or commenting lines with terminals ID in _forward.conf_ file.
 
-To disable forwarding commenting line with required server in _glonassd.conf_, or commenting lines with terminals ID in _forward.conf_ file. And restart daemon again.
+Restart the daemon after edit any of *.conf files.
+
 
 To be continued.

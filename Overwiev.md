@@ -1,6 +1,9 @@
 ### Architecture
 The daemon has thread architecture: each terminal processed in separate thread. Database read/write routines and scheduled tasks work in separate threads also.
 
+### Minimal hardware requirements
+Minimal hardware requirements not tested. Current worker configuration is INTEL S5000VSA server with one Intel(R) Xeon(TM) CPU 2.66GHz processor, 18Gb RAM, one 1Tb HDD for database.
+
 ### Tracker protocols
 **Receiving:** Arnavi, Galileo (all versions), GPS101-GPS103, SAT-LITE / SAT-LITE2, Wialon IPS, Wialon NIS (SOAP / Olympstroy), EGTS (ERA-GLONASS).<br>
 **Sending (forwarding):** all receiving without reencode or reencode to Wialon NIS or EGTS.<br>

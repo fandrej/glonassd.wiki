@@ -39,5 +39,5 @@ Start process of daemon logged as:
 where glonassd[PID] for example.
 
 ### Issues
-Use **cat /var/log/glonassd.log** for view problems.
+Use **cat /var/log/glonassd.log** for view problems.<br>
 Use **grep glonassd /var/log/syslog** for view big problems.

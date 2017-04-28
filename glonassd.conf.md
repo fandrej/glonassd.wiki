@@ -17,6 +17,8 @@ Example:
 	log_maxsize=1024K
 	# log-file placement and name
 	log_file=/var/log/glonassd.log
+	# ID of logged terminal (log terminal data to separate files named <ID>_xxx in <path_to_daemon>/logs dir.)
+	log_imei=
 	# database type:
 	# this parameter used for create the name of the loaded plugins database library file, e.g. "pg.so"
 	db_type=pg
@@ -38,6 +40,10 @@ Example:
 	socket_bufsize=2048
 	# read terminal messages timeout (seconds), when terminal not send parcel for this time it disconnecting
 	socket_timeout=360
+	# forward timeout (sec.) for check/transmit saved files, optimal value 1-3 sec.
+	forward_timeout=1
+	# reconnect to remote server interval (sec.), optimal value 15-30 sec.
+	forward_wait=30
 	# directory for store parcels of the terminal when forwarding it to another server and connection to this server lost
 	forward_files_dir=/opt/glonassd/forward
 	# timers, up to 3 (three) timers
@@ -52,7 +58,7 @@ Example:
 	# listen at the port/protocol for terminal "satlite"
 	# the name of the section used for create the name of the loaded plugins terminal library file, e.g. "satlite.so"
 	# each terminal must have unique port number and name
-	# the number of such sections depends on the number of terminal models taken 
+	# the number of such sections depends on the number of terminal models taken
 	[satlite]
 	protocol=TCP
 	port=50101
@@ -63,7 +69,6 @@ Example:
 	# enable log processing errors for terminal parcels
 	;log_err=1
 
-	
 	# forwading packets to thrid's servers
 	# server name=IP|name,port,net.protocol,terminal protocol
 	# where: net.protocol = 0 - TCP or 1 - UDP

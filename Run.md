@@ -30,7 +30,7 @@ Start process of daemon logged as:
 	21.02.17 08:34:57 forwarder[rnic_e][8042] started
 	21.02.17 08:34:57 forwarder[tu_gal][8043] started
 	21.02.17 08:34:57 forwarder[tu_sat][8044] started
-	21.02.17 08:34:57 database thread[8039]: Connect to database locman on host 192.168.1.202:5432.
+	21.02.17 08:34:57 database thread[8039]: Connect to database locman on host 192.168.101.212:5432.
 	21.02.17 08:34:57 forwarder[tu_gal][8043]: remote host 84.235.146.31:50104 connected
 	21.02.17 08:34:57 forwarder[tu_sat][8044]: remote host 84.235.146.31:50103 connected
 	21.02.17 08:34:57 forwarder[rnic_e][8042]: remote host 82.140.30.175:9201 connected

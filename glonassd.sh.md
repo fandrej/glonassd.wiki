@@ -1,14 +1,14 @@
 	#!/bin/sh
 	### BEGIN INIT INFO
 	# Provides:          glonassd
-	# Required-Start:    $all
-	# Required-Stop:     $local_fs $remote_fs $network $syslog $postgresql
-	# Should-Start:      $postgresql
-	# Should-Stop:       $postgresql
+	# Required-Start:    $local_fs $remote_fs $network $syslog $time
+	# Required-Stop:     $local_fs $remote_fs $network $syslog $time
+	# Should-Start:      postgresql
+	# Should-Stop:       postgresql
 	# Default-Start:     2 3 4 5
 	# Default-Stop:      0 1 6
-	# Short-Description: Start glonassd
-	# Description:       Start glonassd
+	# Short-Description: glonassd init script
+	# Description:       glonassd daemon initialization script
 	### END INIT INFO
 
 	# after change this file run: systemctl daemon-reload

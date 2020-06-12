@@ -9,7 +9,7 @@ Use Makefile for compilation.
 
 This project was compiled with gcc 6.3.0 for x86_64-linux-gnu.
 
-<br>
+
 ### Add Redis library (hiredis) to compilation
 cd /opt/glonassd (or your dir.)<br>
 git clone https://github.com/redis/hiredis.git<br>

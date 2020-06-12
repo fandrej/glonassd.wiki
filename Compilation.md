@@ -7,4 +7,20 @@ Use Makefile for compilation.
 **make pg** for compile database (PostgreSQL) library<br>
 **make name** for compile terminal **name** library
 
-This project was compiled with gcc 4.9.2 for x86_64-linux-gnu.
+This project was compiled with gcc 6.3.0 for x86_64-linux-gnu.
+
+### Add Redis library (hiredis) to compilation
+cd /opt/glonassd (or your dir.)<br>
+git clone https://github.com/redis/hiredis.git<br>
+cd hiredis<br>
+make<br>
+sudo make install<br>
+sudo mkdir /usr/include/hiredis<br>
+sudo cp libhiredis.so /usr/lib/<br>
+sudo cp hiredis.h /usr/include/hiredis/<br>
+sudo cp read.h /usr/include/hiredis/<br>
+sudo cp sds.h /usr/include/hiredis/<br>
+sudo ldconfig<br>
+<br>
+In your.c file:<br>
+#include <hiredis/hiredis.h>

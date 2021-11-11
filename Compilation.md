@@ -10,6 +10,17 @@ Use Makefile for compilation.
 This project was compiled with gcc 6.3.0 for x86_64-linux-gnu.
 
 
+### Add Postgresql library to compilation
+sudo apt-get install libpq-dev<br>
+<br>
+In your *.c file:<br>
+#include <libpq-fe.h><br>
+<br>
+In your Makefile:<br>
+Add:<br>
+-I/usr/include/postgresql -lpq<br>
+to compilation parameters.
+
 ### Add Redis library (hiredis) to compilation
 cd /opt/glonassd (or your dir.)<br>
 git clone https://github.com/redis/hiredis.git<br>
@@ -28,5 +39,5 @@ In your *.c file:<br>
 <br>
 In your Makefile:<br>
 Add:<br>
--I/usr/local/include/hiredis rds.c -lhiredis<br>
+-I/usr/local/include/hiredis -lhiredis<br>
 to compilation parameters.

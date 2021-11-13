@@ -94,3 +94,17 @@ rm -rf odpi<br>
 
 cd /opt/glonassd<br>
 make -B oracle<br>
+
+
+##### Modifi database settings in glonassd.conf
+```
+# database: Oracle
+db_type=oracle
+db_name=ORABASE
+db_schema=
+db_user=database_user
+db_pass=database_user_password
+# Next 2 parameters not used for connectivity, for log messages only:
+db_host=192.168.1.x
+db_port=NNNN
+```

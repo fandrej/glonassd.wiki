@@ -56,7 +56,6 @@ https://oracle.github.io/odpi/doc/installation.html#id8<br>
 ##### Install Oracle client from zip
 https://oracle.github.io/odpi/doc/installation.html#id9<br>
 <br>
-cd /opt/glonassd (or your dir.)<br>
 mkdir -p /opt/oracle<br>
 cd /opt/oracle<br>
 wget https://download.oracle.com/otn_software/linux/instantclient/214000/instantclient-basic-linux.x64-21.4.0.0.0dbru.zip<br>
@@ -64,7 +63,6 @@ unzip instantclient-basic-linux.x64-21.4.0.0.0dbru.zip<br>
 sudo apt-get install libaio1<br>
 sudo sh -c "echo /opt/oracle/instantclient_21_4 > /etc/ld.so.conf.d/oracle-instantclient.conf"<br>
 sudo ldconfig<br>
-cd /opt/glonassd<br>
 mkdir -p /opt/oracle/instantclient_21_4/network/admin<br>
 nano /opt/oracle/instantclient_21_4/network/admin/tnsnames.ora<br>
 ```
@@ -78,6 +76,7 @@ ORABASE =
     )
   )
 ```
+cd /opt/glonassd<br>
 
 ##### install ODPI-C
 git clone https://github.com/oracle/odpi.git<br>
